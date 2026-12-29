@@ -1,0 +1,15 @@
+# secrets and local data
+.env
+*.sqlite3
+backend/media/
+
+# python
+__pycache__/
+*.pyc
+venv/
+.venv/
+
+# editor / OS
+.vscode/
+.idea/
+.DS_Store
