@@ -1,0 +1,85 @@
+{
+  "crops": [
+    {
+      "name": "Tomato",
+      "description": "Widely grown vegetable crop, susceptible to fungal leaf diseases in warm, humid weather.",
+      "diseases": [
+        {
+          "name": "Tomato Early Blight",
+          "symptoms": "Dark brown spots with concentric rings on older, lower leaves; surrounding leaf tissue may turn yellow.",
+          "prevention": "Rotate crops, space plants for airflow, water at the base and clear plant debris after harvest.",
+          "care_guidance": "Remove badly affected lower leaves and keep foliage dry. Ask a local agricultural extension officer which fungicide is approved in your area."
+        },
+        {
+          "name": "Tomato Late Blight",
+          "symptoms": "Large, water-soaked, greasy-looking patches that turn brown; white mould may appear under leaves in humid weather.",
+          "prevention": "Use healthy seedlings, avoid long periods of leaf wetness and remove volunteer plants.",
+          "care_guidance": "Late blight spreads fast: remove and destroy affected plants and contact an extension officer promptly for treatment advice."
+        },
+        {
+          "name": "Healthy Tomato Leaf",
+          "is_healthy": true,
+          "symptoms": "Even green colour with no spots, lesions or mould.",
+          "prevention": "Keep monitoring leaves weekly and water at the base of the plant.",
+          "care_guidance": "No disease signs detected. Continue normal care."
+        }
+      ]
+    },
+    {
+      "name": "Potato",
+      "description": "Staple tuber crop; foliage diseases can reduce yield quickly in cool, wet weather.",
+      "diseases": [
+        {
+          "name": "Potato Early Blight",
+          "symptoms": "Small dark spots with target-like rings on older leaves, which enlarge and cause leaves to yellow.",
+          "prevention": "Rotate crops, use certified seed tubers and keep plants well nourished and watered.",
+          "care_guidance": "Remove heavily affected foliage and avoid overhead watering. Ask an extension officer about locally approved treatments."
+        },
+        {
+          "name": "Potato Late Blight",
+          "symptoms": "Water-soaked dark patches on leaves and stems that spread rapidly; white growth under leaves in damp weather.",
+          "prevention": "Plant certified disease-free tubers, ensure good drainage and avoid long periods of leaf wetness.",
+          "care_guidance": "Remove and destroy affected plants and contact an extension officer quickly, as late blight can spread across a field."
+        },
+        {
+          "name": "Healthy Potato Leaf",
+          "is_healthy": true,
+          "symptoms": "Uniform green leaves without spots or wilting.",
+          "prevention": "Scout the field regularly, especially after rain.",
+          "care_guidance": "No disease signs detected. Continue normal care."
+        }
+      ]
+    },
+    {
+      "name": "Rice",
+      "description": "Main cereal crop in Bangladesh; leaf diseases are common during humid, wet seasons.",
+      "diseases": [
+        {
+          "name": "Rice Blast",
+          "symptoms": "Diamond-shaped spots with grey centres and brown edges on leaves; severe cases affect the neck of the panicle.",
+          "prevention": "Use resistant varieties, avoid excess nitrogen fertiliser and keep fields well managed.",
+          "care_guidance": "Consult an agricultural extension officer promptly, as blast can spread quickly and treatment depends on growth stage."
+        },
+        {
+          "name": "Rice Brown Spot",
+          "symptoms": "Small oval brown spots on leaves, often linked to nutrient-poor soil or water stress.",
+          "prevention": "Use healthy seed, balanced fertiliser (especially potassium) and avoid water stress.",
+          "care_guidance": "Improve soil nutrition and field management; ask an extension officer about treatment if spots keep spreading."
+        },
+        {
+          "name": "Rice Bacterial Leaf Blight",
+          "symptoms": "Water-soaked or yellow stripes starting at leaf tips and edges that turn grey-white.",
+          "prevention": "Use resistant varieties, clean seed and avoid excessive nitrogen; drain fields between rains where possible.",
+          "care_guidance": "Avoid moving water or tools from affected fields to healthy ones and consult an extension officer."
+        },
+        {
+          "name": "Healthy Rice Leaf",
+          "is_healthy": true,
+          "symptoms": "Even green leaves without lesions or striping.",
+          "prevention": "Keep monitoring the crop through each growth stage.",
+          "care_guidance": "No disease signs detected. Continue normal care."
+        }
+      ]
+    }
+  ]
+}
